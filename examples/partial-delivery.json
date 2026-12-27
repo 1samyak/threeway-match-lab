@@ -1,0 +1,114 @@
+{
+  "order_lines": [
+    {
+      "po": "PO-1",
+      "line": "L1",
+      "quantity": 10,
+      "unit_price_minor": 25000,
+      "currency": "INR",
+      "tolerance_minor": 250
+    }
+  ],
+  "events": [
+    {
+      "kind": "receipt",
+      "id": "R1",
+      "po": "PO-1",
+      "line": "L1",
+      "quantity": 4
+    },
+    {
+      "kind": "receipt",
+      "id": "R2",
+      "po": "PO-1",
+      "line": "L1",
+      "quantity": 3
+    },
+    {
+      "kind": "receipt",
+      "id": "R2",
+      "po": "PO-1",
+      "line": "L1",
+      "quantity": 3
+    },
+    {
+      "kind": "invoice",
+      "id": "I1",
+      "lines": [
+        {
+          "po": "PO-1",
+          "line": "L1",
+          "quantity": 6,
+          "unit_price_minor": 25000,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "kind": "invoice",
+      "id": "I2",
+      "lines": [
+        {
+          "po": "PO-1",
+          "line": "L1",
+          "quantity": 2,
+          "unit_price_minor": 25000,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "kind": "receipt",
+      "id": "R3",
+      "po": "PO-1",
+      "line": "L1",
+      "quantity": 3
+    },
+    {
+      "kind": "invoice",
+      "id": "I2",
+      "lines": [
+        {
+          "po": "PO-1",
+          "line": "L1",
+          "quantity": 2,
+          "unit_price_minor": 25000,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "kind": "receipt",
+      "id": "R2",
+      "po": "PO-1",
+      "line": "L1",
+      "quantity": 2
+    },
+    {
+      "kind": "invoice",
+      "id": "I3",
+      "lines": [
+        {
+          "po": "PO-1",
+          "line": "L1",
+          "quantity": 1,
+          "unit_price_minor": 25251,
+          "currency": "INR"
+        }
+      ]
+    },
+    {
+      "kind": "invoice",
+      "id": "I4",
+      "lines": [
+        {
+          "po": "PO-1",
+          "line": "L1",
+          "quantity": 1,
+          "unit_price_minor": 25250,
+          "currency": "INR"
+        }
+      ]
+    }
+  ]
+}

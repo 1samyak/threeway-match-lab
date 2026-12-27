@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "threeway-match-lab"
+version = "0.1.0"
+description = "Deterministic offline purchase order, receipt and invoice matcher"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+dependencies = []
+keywords = ["procurement", "accounts-payable", "reconciliation"]
+
+[project.scripts]
+threeway-match-lab = "threeway_match_lab.cli:main"
+
+[tool.setuptools]
+packages = ["threeway_match_lab"]
